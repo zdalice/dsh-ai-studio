@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI 创作台",
+    "description": "把你自己配置的 AI 聚合站接进 DSH：Host 侧注册 studio_* 工具让 Agent 直接出图、写文案，Web UI 的「AI 创作台」面板用同一套渠道按模块、分类、尺寸浏览并提交生成，最后在作品库里回看结果。",
+    "detail": "docs/DETAIL.md"
+  }
+}

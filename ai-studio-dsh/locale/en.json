@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI creation studio",
+    "description": "Connects the AI aggregation site you configure to DSH: host-side studio_* tools let the agent generate images and copy, and the AI creation studio panel in the Web UI browses modules, categories, and sizes over the same channel, submits generations, and lists the results in a work library.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="AI 创作台">
+  <title>AI 创作台</title>
+  <defs>
+    <clipPath id="aiStudioIconScene">
+      <rect x="3.45" y="5.25" width="17.1" height="13.5" rx="2.15"/>
+    </clipPath>
+  </defs>
+  <rect x="2.6" y="4.4" width="18.8" height="15.2" rx="3" fill="none" stroke="#2b6f6a" stroke-width="1.7"/>
+  <g clip-path="url(#aiStudioIconScene)">
+    <path d="M 3 19.2 L 8.6 10.9 L 12.6 15.4 L 15.8 11.6 L 21 19.2 Z" fill="#4f9e94"/>
+    <path d="M 16.2 6.5 L 16.95 8.15 L 18.6 8.9 L 16.95 9.65 L 16.2 11.3 L 15.45 9.65 L 13.8 8.9 L 15.45 8.15 Z" fill="#e0a33c"/>
+  </g>
+</svg>

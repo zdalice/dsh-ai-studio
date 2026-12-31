@@ -1,0 +1,7 @@
+# 把「视频拆解与复刻」挂进 DSH。
+#
+# 一行对应一个插件条目：Host 半边是 index.js，
+# Client 半边由 package.json 的 dsh.client 段声明（client.js）。
+- insert:
+    - id: video-remake
+      name: '@local/video-remake'

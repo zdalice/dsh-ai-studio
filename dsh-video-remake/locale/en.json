@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video breakdown and remake",
+    "description": "Adds a Video breakdown and remake panel to the sidebar that turns copy-the-form-keep-your-content into two clicks. A source video can get in three ways: upload a local file (drag and drop, 500MB each), paste a video link for the plugin to fetch, or pick a video already in the workspace. Fetching works without login on sites such as Bilibili; Douyin and Xiaohongshu usually need login cookies, which are picked up automatically from a cookies.txt in the workspace root; WeChat Channels cannot be fetched, so upload the file instead. The panel then transcribes the speech locally with per-sentence timestamps and breaks out shots and pacing: shot count, per-shot durations, cut points, a frame contact sheet, and one key frame per shot. In the same panel you supply your own script, a media folder, and an aspect ratio, and it renders a remake with synthesized voiceover and sentence-synced captions - same form, new content. Transcription runs on a local SenseVoice model and the voiceover uses free speech synthesis, so the whole flow is offline and needs no API key. The operations are also registered as agent tools (video_breakdown, video_fetch, video_remake, video_job_status), so the agent can run them from chat. Uploads stay in uploads/, fetched videos in ref/, breakdown output in analysis/, and renders in output/; all reads and writes stay inside the workspace that holds this plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

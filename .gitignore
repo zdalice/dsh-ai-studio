@@ -1,0 +1,57 @@
+# ===== 依赖 / 构建产物 =====
+node_modules/
+.pnpm-store/
+dist/
+*.tsbuildinfo
+
+# ===== 运行期数据 / 本地环境 / 日志 =====
+.env
+.env.*
+!.env.example
+*.local
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 独立版 AI 创作台的本地数据（PGlite 数据库、上传与生成的图片）
+ai-studio/.data/
+ai-studio/apps/api/storage/
+
+# ===== 生成媒体与工作目录 =====
+/uploads/
+/output/
+/build/
+/test_out/
+/analysis/
+/media/
+/_selfcheck/
+/bin/
+
+# ===== Python 依赖与缓存 =====
+/tools/pylibs/
+/tools/pylibs312/
+/tools/wheels/
+/tools/wheels312/
+/tools/__pycache__/
+/tools/_tmp/
+__pycache__/
+*.pyc
+
+# ===== _ref 里的浏览器配置（含 cookies）、抓取的第三方页面与截图 =====
+/_ref/appshots*/
+/_ref/shots/
+/_ref/js/
+/_ref/*.js
+/_ref/index.html
+/_ref/*.decoded.*
+/_ref/*.png
+/_ref/*.jpg
+/_ref/gh-*
+/_ref/.gh-config/
+/_ref/.persist-expect.json
+
+# ===== 编辑器 / 系统 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

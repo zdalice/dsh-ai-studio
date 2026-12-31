@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="AI 创作台：画布上的一幅画面与三档输出尺寸">
+  <title>AI 创作台：画布上的一幅画面与三档输出尺寸</title>
+  <defs>
+    <clipPath id="aiStudioPreviewScene">
+      <rect x="46.5" y="62.5" width="379" height="175" rx="15"/>
+    </clipPath>
+  </defs>
+  <rect x="44" y="60" width="384" height="180" rx="18" fill="#4f9e94" fill-opacity="0.1" stroke="#2b6f6a" stroke-width="5"/>
+  <g clip-path="url(#aiStudioPreviewScene)">
+    <circle cx="152" cy="104" r="28" fill="#e0a33c"/>
+    <path d="M 44 240 L 176 112 L 262 190 L 340 128 L 432 240 Z" fill="#a8d8d2"/>
+    <path d="M 44 240 L 140 168 L 220 232 L 300 162 L 432 240 Z" fill="#4f9e94"/>
+    <path d="M 350 82 L 359 99 L 376 108 L 359 117 L 350 134 L 341 117 L 324 108 L 341 99 Z" fill="#e0a33c"/>
+  </g>
+  <rect x="452" y="60" width="148" height="83" rx="12" fill="#4f9e94" fill-opacity="0.1" stroke="#2b6f6a" stroke-width="5"/>
+  <rect x="452" y="151" width="50" height="89" rx="10" fill="#4f9e94" fill-opacity="0.1" stroke="#2b6f6a" stroke-width="5"/>
+  <rect x="514" y="164" width="76" height="76" rx="12" fill="#e0a33c" fill-opacity="0.18" stroke="#e0a33c" stroke-width="5"/>
+</svg>
